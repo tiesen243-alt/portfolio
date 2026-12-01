@@ -6,8 +6,6 @@ const withMDX = createMDX()
 
 const config = {
   reactStrictMode: true,
-  cacheComponents: true,
-  partialPrefetching: true,
   typescript: { ignoreBuildErrors: true },
   images: {
     remotePatterns: [{ hostname: '1.gravatar.com' }],
