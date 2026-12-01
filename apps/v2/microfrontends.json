@@ -1,0 +1,17 @@
+{
+  "$schema": "https://openapi.vercel.sh/microfrontends.json",
+  "applications": {
+    "portfolio-v2": {
+      "development": {
+        "fallback": "tiesen.id.vn"
+      }
+    },
+    "portfolio-v1": {
+      "routing": [
+        {
+          "paths": ["/v1/:path*"]
+        }
+      ]
+    }
+  }
+}
