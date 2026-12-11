@@ -23,6 +23,6 @@ export default function HomePage() {
 
 export const metadata = createMetadata({
   openGraph: {
-    images: `/api/og?image=/assets/logotype.png`,
+    images: `/api/og?uwu=true`,
   },
 })
