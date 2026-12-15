@@ -24,8 +24,8 @@
   },
   "devDependencies": {
     "fumadocs-core": "catalog:fumadocs",
-    "oxfmt": "^0.82.0",
-    "oxlint": "^1.97.0",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
     "turbo": "^2.11.14"
   },
   "devEngines": {
@@ -52,7 +52,7 @@
       "typescript": "^7.0.2"
     },
     "react": {
-      "@types/react": "^19.3.3",
+      "@types/react": "^19.3.4",
       "@types/react-dom": "^19.3.0",
       "react": "^19.3.1",
       "react-dom": "^19.3.1",
@@ -63,10 +63,10 @@
       "tailwindcss": "^4.3.5"
     },
     "fumadocs": {
-      "@fumadocs/base-ui": "^16.20.4",
+      "@fumadocs/base-ui": "^16.20.6",
       "@fumadocs/mdx-remote": "^1.5.5",
-      "fumadocs-core": "^16.20.4",
-      "fumadocs-mdx": "^16.1.1"
+      "fumadocs-core": "^16.20.6",
+      "fumadocs-mdx": "^16.1.3"
     }
   }
 }

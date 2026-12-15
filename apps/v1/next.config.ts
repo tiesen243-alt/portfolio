@@ -34,6 +34,9 @@ const config = {
       destination: '/llms.mdx/:path*.txt',
     },
   ],
+
+  agentRules: false,
+  experimental: { agentUpgrade: false },
 } satisfies NextConfig
 
 export default withMDX(config)
